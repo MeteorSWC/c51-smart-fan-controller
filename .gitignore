@@ -1,0 +1,32 @@
+# Build outputs
+build/
+Objects/
+Listings/
+*.obj
+*.o
+*.lst
+*.m51
+*.map
+*.hex
+*.lnp
+*.plg
+*.htm
+*.__i
+*._ia
+
+# Keil C51 user/session files
+*.uvgui.*
+*.uvopt
+*.bak
+
+# EIDE / VS Code local caches
+.eide/env.ini
+.eide/log/
+.vscode/settings.json
+*.old
+*.db
+*.lock
+
+# OS junk
+.DS_Store
+Thumbs.db

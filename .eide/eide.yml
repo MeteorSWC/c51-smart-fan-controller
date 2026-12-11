@@ -1,0 +1,73 @@
+version: "4.1"
+name: Project
+type: C51
+deviceName: null
+packDir: null
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: User
+      files:
+        - path: main.c
+      folders: []
+    - name: Drivers
+      files:
+        - path: Drivers/Delay.c
+        - path: Drivers/Key.c
+        - path: Drivers/LCD1602.c
+        - path: Drivers/Motor.c
+        - path: Drivers/Timer0.c
+        - path: Drivers/Timer1.c
+        - path: Drivers/Delay.h
+        - path: Drivers/Key.h
+        - path: Drivers/LCD1602.h
+        - path: Drivers/Motor.h
+        - path: Drivers/Timer0.h
+        - path: Drivers/Timer1.h
+      folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: 4d3f46dfa7cad8d98c3231c3c6fd40ad
+targets:
+  Target 1:
+    cppPreprocessAttrs:
+      defineList: []
+      incList:
+        - .
+        - Drivers
+      libList: []
+    excludeList: []
+    settings:
+      debugger: unknown
+    toolchain: Keil_C51
+    toolchainConfigMap:
+      Keil_C51:
+        options:
+          version: 2
+          afterBuildTasks: []
+          asm-compiler: {}
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            optimization-level: level-8
+            optimization-type: SPEED
+          global:
+            ram-mode: SMALL
+            rom-mode: LARGE
+          linker:
+            misc-controls: ""
+            output-format: elf
+            remove-unused: true
+    uploadConfigMap:
+      Custom:
+        bin: ""
+        commandLine: ""
+        eraseChipCommand: ""
+      stcgal:
+        bin: ""
+        eepromImgPath: "null"
+        extraOptions: ""
+        options: .eide/stc.flash.json
+    uploader: stcgal
